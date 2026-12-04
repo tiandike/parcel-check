@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env*
+!.env.example
+.data/
+.netlify/
+.wrangler/
+.vercel/
+*.log
+*.tmp
+*-backup*.json

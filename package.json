@@ -1,0 +1,14 @@
+{
+  "name": "parcel-check",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node build.cjs",
+    "start": "node server.mjs",
+    "test": "node --test core.test.cjs",
+    "check": "node --check app.js && node --check core.js && node --check build.cjs && node --check server.mjs"
+  }
+}
